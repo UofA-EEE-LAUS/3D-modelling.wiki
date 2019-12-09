@@ -1,13 +1,11 @@
 # Rover Wiki page
-Welcome to the Wiki page for the Rover V-REP simulation/testing environment.
-<br>
-This page outlines the V-REP and MATLAB remote API control of 3 omni-wheel rover
+Welcome to the Wiki page for the Rover V-REP simulation/testing environment.\
+This page outlines the V-REP and MATLAB remote API control of 3 omni-wheel rover.\
 <img src="https://github.com/UofA-EEE-LAUS/3D-modelling/blob/master/Rover/images/banner.jpg">
 
-For using the *rover_script.m* provided, install V-REP and MATLAB (1-2)
-For creating your own simulation/workspace continue with steps (3-5)
 
--------------------------------INSTRUCTIONS--------------------------------
+
+## Instructions
 
 1. Download and install V-REP from http://www.coppeliarobotics.com/downloads
 
