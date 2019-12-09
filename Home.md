@@ -1,5 +1,5 @@
 # Welcome to the 3D-modelling wiki!
-This page serves as a contents page.\
+This page serves as a contents page.
 ## Resources
 The planning document for the project
 * [Project plan](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/Project-Plan)
