@@ -1,7 +1,7 @@
 # Welcome to the 3D-modelling wiki!
 
 ## Resources
-[Project plan](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/Project-Management)
+[Project plan](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/Project-Plan)
 
 ### Project domains
 [Rover](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/Rover)
