@@ -1,11 +1,14 @@
 # Welcome to the 3D-modelling wiki!
-
+This page serves as a contents page.\
 ## Resources
-[Project plan](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/Project-Plan)
+The planning document for the project
+* [Project plan](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/Project-Plan)
 
 ### Project domains
-[Rover](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/Rover)
+Each aspect of the project has its own wiki page, which the designated team member will keep updated.
 
-[CrazyFlie](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/)
+* [Rover](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/Rover)
 
-[Robot Arm](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/RobotArm)
+* [CrazyFlie](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/)
+
+* [Robot Arm](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/RobotArm)
