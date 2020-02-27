@@ -18,8 +18,8 @@ Bryce Chung
 a1743548@student.adelaide.edu.au 
 
 ### Unmanned aerial vehicle
-Rui Yan
-a1754739@student.adelaide.edu.au
+Ziming Wang
+ziming.wang@student.adelaide.edu.au 
 
 ### Robotic arm
 Ziming Wang
