@@ -30,7 +30,7 @@ http://www.coppeliarobotics.com/helpFiles/en/remoteApiFunctionsMatlab.htm
 Each aspect of the project has its own wiki page, which the designated team member will keep updated.
 These wiki pages contain instructions on setting up the simulations.
 * [Rover](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/Rover)
-* [CrazyFlie](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/)
+* [CrazyFlie](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/CrazyFlie)
 * [Robot Arm](https://github.com/UofA-EEE-LAUS/3D-modelling/wiki/RobotArm)
 
 ## Planning document
