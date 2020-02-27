@@ -10,7 +10,7 @@ Any questions about your module, please consult the designated group member belo
 
 ### Rover platform
 Bryce Chung
-a1743548@student.adelaide.edu.au 
+bryce.chung@student.adelaide.edu.au 
 
 ### Unmanned aerial vehicle
 Ziming Wang
