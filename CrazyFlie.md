@@ -10,4 +10,11 @@ This model and remote API could achieve one Crazyflie's moving to 6 directions a
 ## UAV Components
 ### Crazyflie 
 Crazyflie 2.0 \
-https://www.bitcraze.io/crazyflie-2/ \
+https://www.bitcraze.io/crazyflie-2/ 
+
+### expension deck
+flow deck v2
+https://www.bitcraze.io/flow-deck-v2/
+
+multi-ranger deck
+https://www.bitcraze.io/multi-ranger-deck/
