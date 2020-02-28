@@ -13,8 +13,8 @@ Crazyflie 2.0 \
 https://www.bitcraze.io/crazyflie-2/ 
 
 ### expension deck
-flow deck v2
+flow deck v2 \
 https://www.bitcraze.io/flow-deck-v2/
 
-multi-ranger deck
+multi-ranger deck \
 https://www.bitcraze.io/multi-ranger-deck/
