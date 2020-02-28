@@ -5,6 +5,9 @@ This page outlines the V-REP and MATLAB remote API control of UAV.\
 
 ## Instructions
 Please using the `Crazyflie.m` and `Crazyflie3.ttt` provided, install MATLAB and V-REP.\
-This model and remote API could achieve one Crazyflie's moving to 6 directions and hover at the same attitude and rotation as z axis.\
+This model and remote API could achieve one Crazyflie's moving to 6 directions and hover at the same attitude and rotation as z axis.
 
-
+## UAV Components
+### Crazyflie 
+Crazyflie 2.0 \
+https://www.bitcraze.io/crazyflie-2/ \
