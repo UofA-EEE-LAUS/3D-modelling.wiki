@@ -19,8 +19,8 @@ C:\Program Files\V-REP3\V-REP_PRO_EDU\programming\remoteApiBindings\lib\lib\Wind
 ```
 are copied into the current MATLAB workspace.\
 From here, use the code provided in the desired part:
-* [CrazyFlie](https://github.com/UofA-EEE-LAUS/3D-modelling/tree/master/Rover)
-* [RobotArm](https://github.com/UofA-EEE-LAUS/3D-modelling/tree/master/Rover)
+* [CrazyFlie](https://github.com/UofA-EEE-LAUS/3D-modelling/tree/master/CrazyFlie)
+* [RobotArm](https://github.com/UofA-EEE-LAUS/3D-modelling/tree/master/RobotArm)
 * [Rover](https://github.com/UofA-EEE-LAUS/3D-modelling/tree/master/Rover)
 
 For more information on the API functions available in MATLAB, please see:\
